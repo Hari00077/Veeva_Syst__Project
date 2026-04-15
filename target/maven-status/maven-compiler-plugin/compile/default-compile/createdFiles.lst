@@ -1,0 +1,6 @@
+base\BaseTest.class
+utils\ConfigReader.class
+pages\ResultsPage.class
+utils\DriverFactory.class
+pages\CartPage.class
+pages\HomePage.class
